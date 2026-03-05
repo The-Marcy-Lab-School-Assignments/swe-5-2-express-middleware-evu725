@@ -19,7 +19,7 @@ Express is described as a framework that "wraps" `node:http`. What does that mea
 What are **controllers** and **middleware** in Express? What are each responsible for and how do they work together to handle incoming requests?
 
 **Your answer here**:
-
+**Controllers** are the 
 ---
 
 ## Question 3: Query Strings and Route Parameters
